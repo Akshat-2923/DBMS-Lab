@@ -15,6 +15,9 @@ This repository contains the complete laboratory curriculum for Database Managem
 | **[Experiment 5](./Experiment-5/)** | **Views & Recursive CTEs** | `views_and_recursive_cte.sql` | Virtual tables, updatability checks via `information_schema`, hierarchical CTE |
 | **[Experiment 6](./Experiment-6/)** | **Procedures, Triggers & Auditing** | `procedures_and_triggers.sql` | `transfer_employee` stored procedure, rollback handlers, salary & audit triggers |
 | **[Experiment 7](./Experiment-7/)** | **Schema Normalization** | `schema_normalization.sql` | Step-by-step UNF $\rightarrow$ 1NF $\rightarrow$ 2NF $\rightarrow$ 3NF $\rightarrow$ BCNF, lossless join verification |
+| **[Experiment 8](./Experiment-8/)** | **Transactions & Concurrency Control** | `transactions_and_concurrency.sql` | `BEGIN`/`START TRANSACTION`, `COMMIT`, `ROLLBACK`, `SAVEPOINT`, partial failure recovery, isolation levels |
+| **[Experiment 9](./Experiment-9/)** | **Query Performance & Indexing** | `indexing_and_performance.sql` | 5,000+ Railway Booking rows, single vs. composite indexes, `EXPLAIN` plan comparison & benchmarking |
+| **[Experiment 10](./Experiment-10/)** | **Query Optimization & Rewriting** | `query_optimization.sql` | 10,000+ Sales rows, 5 SQL anti-patterns, `EXPLAIN`, covering indexes, SARGable rewrites & timings |
 
 ---
 
@@ -54,8 +57,17 @@ DBMS-Lab/
 ├── Experiment-6/
 │   ├── procedures_and_triggers.sql
 │   └── README.md
-└── Experiment-7/
-    ├── schema_normalization.sql
+├── Experiment-7/
+│   ├── schema_normalization.sql
+│   └── README.md
+├── Experiment-8/
+│   ├── transactions_and_concurrency.sql
+│   └── README.md
+├── Experiment-9/
+│   ├── indexing_and_performance.sql
+│   └── README.md
+└── Experiment-10/
+    ├── query_optimization.sql
     └── README.md
 ```
 
