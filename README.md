@@ -18,12 +18,24 @@ This repository contains the complete laboratory curriculum for Database Managem
 
 ---
 
+## Certificates
+
+| Certificate | Platform | Date | Credential / Verification | File |
+| :--- | :--- | :--- | :--- | :--- |
+| **SQL (Basic)** | HackerRank | 13 Nov, 2026 | ID: `94F27A7A647A` | [`HackerRank_SQL_Basic_Certificate.pdf`](./Certificates/HackerRank_SQL_Basic_Certificate.pdf) |
+| **SQL Developer** | Infosys Springboard | 18 Nov, 2026 | [verify.onwingspan.com](https://verify.onwingspan.com) | [`Infosys_Springboard_SQL_Developer_Certificate.pdf`](./Certificates/Infosys_Springboard_SQL_Developer_Certificate.pdf) |
+
+---
+
 ## Repository Structure
 
 ```text
 DBMS-Lab/
 ├── .gitignore
 ├── README.md
+├── Certificates/
+│   ├── HackerRank_SQL_Basic_Certificate.pdf
+│   └── Infosys_Springboard_SQL_Developer_Certificate.pdf
 ├── Experiment-1/
 │   ├── ER_Diagram.drawio
 │   └── README.md
